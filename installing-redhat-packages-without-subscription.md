@@ -8,6 +8,7 @@ b. df -lh
 
 logs:
 [microchip@localhost ~]$ df -lh
+
 Filesystem             Size  Used Avail Use% Mounted on
 /dev/mapper/rhel-root   50G  3.3G   47G   7% /
 devtmpfs                16G     0   16G   0% /dev
@@ -28,6 +29,7 @@ mount: /dev/sr0 is write-protected, mounting read-only
 [root@localhost microchip]#
 
 [root@localhost microchip]# df -lh
+
 Filesystem             Size  Used Avail Use% Mounted on
 /dev/mapper/rhel-root   50G  3.3G   47G   7% /
 devtmpfs                16G     0   16G   0% /dev
